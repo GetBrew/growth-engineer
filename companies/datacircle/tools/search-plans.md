@@ -6,5 +6,9 @@ capability: compare-apis
 docs: https://api.datacircle.dev/v1/openapi.json
 mcp: search_plans
 api: GET /plans
-updated: 2026-11-09
+aliases:
+  - datacircle/get-linkedin-profile-fetchin
+  - datacircle/get-linkedin-profile-harvestapi
+  - datacircle/get-linkedin-profile-up2data
+updated: 2026-12-09
 ---
