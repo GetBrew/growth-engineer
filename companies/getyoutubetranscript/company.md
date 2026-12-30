@@ -22,13 +22,14 @@ api:
   env: GYT_API_KEY
   keyUrl: https://getyoutubetranscript.com/dashboard
   docs: https://getyoutubetranscript.com/docs
-  notes: "Transcripts, searches and channel video pages cost 1 credit each, and failed requests cost nothing. `GET /credits` is free, the cheapest check of a key. New accounts get 100 free credits, no card."
+  notes: "Most calls cost 1 credit, AI transcripts 3 per minute of video; failed requests cost nothing. `GET /credits` is free, the cheapest check of a key. API and MCP sign-ups get 100 free credits without a card; on the website they come with a trial that asks for one."
 status: published
-updated: 2026-11-16
+updated: 2026-12-30
 ---
 
 GetYouTubeTranscript returns the transcript of a YouTube video as text or JSON,
 with optional timestamps, in any caption language the video has. It also
 searches YouTube and lists a channel's uploads and a playlist's videos, so an
 agent can research what creators and competitors say in their videos. It reads
-the captions a video already has; it does not run speech-to-text.
+the captions a video already has, and can transcribe the audio when there are
+none.
