@@ -47,6 +47,9 @@ capability:
   compare-apis:
     label: Compare APIs
     synonyms: [api directory, api pricing, api comparison, gtm apis, api plans]
+  compare-software:
+    label: Compare software
+    synonyms: [software pricing, saas pricing, software comparison, tool comparison, software directory, tool stack]
   design-assets:
     label: Design assets
     synonyms: [design, graphics, creative, mockups]
