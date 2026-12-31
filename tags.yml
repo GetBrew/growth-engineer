@@ -71,6 +71,9 @@ capability:
   host-meetings:
     label: Host meetings
     synonyms: [meetings, video calls, webinars]
+  launch-products:
+    label: Launch products
+    synonyms: [product launch, launch platform, launch day, startup launch, launch directory]
   make-calls:
     label: Make phone calls
     synonyms: [calls, voice, phone calls, outbound calls, dialer]
@@ -199,6 +202,9 @@ category:
   intent:
     label: Intent
     synonyms: [intent data, signals]
+  launch-platform:
+    label: Launch platform
+    synonyms: [product launches, launch site, launch directory]
   messaging:
     label: Messaging
     synonyms: [messaging, chat, notifications]
